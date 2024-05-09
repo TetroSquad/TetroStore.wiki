@@ -2,7 +2,7 @@ let's cut the branches
 
 **release** - the most stable and current
 
-**pre-release **- stable and has features that are not in the release but will be
+**pre-release** - stable and has features that are not in the release but will be
 
 **beta** - not stable and has new features that are being tested
 
